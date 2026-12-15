@@ -1,0 +1,6 @@
+bin/.ara612-bin
+__pycache__/
+*.pyc
+.DS_Store
+planilha.csv
+crm.json
