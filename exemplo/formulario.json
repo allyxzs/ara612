@@ -1,0 +1,11 @@
+{
+  "nome": "Inscrição — Oficina de Cerâmica",
+  "campos": [
+    {"nome": "nome", "rotulo": "Nome completo", "tipo": "texto", "obrigatorio": true},
+    {"nome": "email", "rotulo": "E-mail", "tipo": "email", "obrigatorio": true},
+    {"nome": "telefone", "rotulo": "Telefone", "tipo": "telefone"},
+    {"nome": "turma", "rotulo": "Turma", "tipo": "escolha", "obrigatorio": true, "opcoes": ["manhã", "tarde", "noite"]},
+    {"nome": "vagas", "rotulo": "Vagas", "tipo": "numero", "obrigatorio": true, "minimo": 1, "maximo": 4},
+    {"nome": "newsletter", "rotulo": "Receber novidades", "tipo": "caixa"}
+  ]
+}

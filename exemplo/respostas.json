@@ -1,0 +1,10 @@
+[
+  {"nome": "Marina Duarte", "email": "marina@exemplo.com", "telefone": "(11) 98765-4321", "turma": "manhã", "vagas": 2, "newsletter": true},
+  {"nome": "Paulo Serra", "email": "paulo@exemplo.com", "turma": "tarde", "vagas": 1, "newsletter": false},
+  {"nome": "Marina Duarte", "email": "MARINA@exemplo.com", "turma": "noite", "vagas": 1},
+  {"nome": "Lia Prado", "email": "lia@@exemplo", "turma": "manhã", "vagas": 1},
+  {"email": "rafa@exemplo.com", "turma": "tarde", "vagas": 2},
+  {"nome": "Theo Ramos", "email": "theo@exemplo.com", "turma": "madrugada", "vagas": 1},
+  {"nome": "Bia Lemos", "email": "bia@exemplo.com", "telefone": "(21) 97654-3210", "turma": "noite", "vagas": 3, "newsletter": true},
+  {"nome": "Caio Melo", "email": "caio@exemplo.com", "turma": "manhã", "vagas": 9}
+]
